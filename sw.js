@@ -6,7 +6,7 @@
 
 // gen:start (written by scripts/gen.mjs: run `npm run gen`)
 const PREFIX = "bauhaus-london";
-const VERSION = "701260d70fcc";
+const VERSION = "1a50bc539447";
 const APP_FILES = [
   "./",
   "./index.html",
@@ -25,7 +25,18 @@ const APP_FILES = [
   "./icons/icon-180.png",
   "./icons/icon-192.png",
   "./icons/icon-512.png",
-  "./icons/icon-maskable-512.png"
+  "./icons/icon-maskable-512.png",
+  "./images/hero.avif",
+  "./images/levy-house.avif",
+  "./images/cohen-house.avif",
+  "./images/isokon-flats.avif",
+  "./images/isokon-flats--iso-stairs.avif",
+  "./images/isokon-flats--iso-plaque.avif",
+  "./images/parkhill-road.avif",
+  "./images/parkhill-road--park-mondrian.avif",
+  "./images/parkhill-road--park-moore.avif",
+  "./images/lunch.avif",
+  "./images/willow-road.avif"
 ];
 // gen:end
 const APP_CACHE = `${PREFIX}-app-${VERSION}`;

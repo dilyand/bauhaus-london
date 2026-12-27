@@ -1,6 +1,6 @@
 # Bauhaus London: a self-guided architecture tour
 
-Source: https://bauhaus-london.vercel.app/ · Tour text is CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/): quote and share it with a link back to https://bauhaus-london.vercel.app/, non-commercially. The author asks that it is not used to train AI models.
+Source: https://bauhaus-london.vercel.app/ · Tour text is CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/): quote and share it with a link back to https://bauhaus-london.vercel.app/, non-commercially. The author asks that it is not used to train AI models. Photos are from Wikimedia Commons under free licences and are credited on each page.
 
 In the mid-1930s three leading figures of the Bauhaus, Germany's radical school of design, found refuge in a new block of flats in Hampstead. This tour follows them.
 
