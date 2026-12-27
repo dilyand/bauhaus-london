@@ -144,7 +144,7 @@ export const stops = [
     getThere: ["The gallery is in the building's former garage, at the right-hand end as you face the flats."],
     hours: { "fri-sun": "11:00-16:00" },
     season: { from: "03-01", to: "11-30" },
-    closures: [{ from: "2026-12-01", to: "2027-03-04", reason: "Closed for the winter. Reopens Friday 5 March 2027." }],
+    closures: [{ from: "2026-12-01", to: "2027-03-04", message: "Reopens Friday 5 March 2027." }],
     hoursNote: `Usually open Friday to Sunday, 11:00–16:00, from the start of March to the end of November. No booking needed. <a href="${ISOKON}/pages/contact-us">Check opening times</a>.`,
     lookFor: { label: "Look for", items: [
       { id: "gal-kitchen", text: "The recreated kitchen. See how much is fitted into how little floor.", themes: ["small"] },

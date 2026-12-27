@@ -27,6 +27,7 @@ test("closed by weekday, season or closure; past closures disappear", () => {
   const works = { closures: [{ from: "2027-06-01", to: "2027-06-05", reason: "Works." }] };
   assert.match(closedOn(works, SAT), /until 5 June 2027\. Works\./);
   assert.equal(closedOn(works, MON), null);
+  assert.equal(closedOn({ closures: [{ to: "2027-06-05", message: "Reopens Sunday." }] }, SAT), "Reopens Sunday.");
   assert.deepEqual(alertsFor(works, MON), []);
   assert.match(alertsFor(works, date(2027, 5, 1))[0].text, /from 1 June 2027/);
 });
