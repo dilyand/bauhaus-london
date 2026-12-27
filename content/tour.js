@@ -21,7 +21,7 @@ export const meta = {
     { label: "Best day", value: "Saturday, March to October" },
     { label: "Cost", value: "2 Willow Road is paid, and free for National Trust members. The other stops are free" },
   ],
-  plannedStart: "10:00",
+  plannedStart: "09:50",
   finishWalk: "About 10 minutes' walk",
   start: { name: "South Kensington station", short: "South Kensington", coords: [51.49409, -0.17414] },
   finish: { name: "Hampstead Heath station", short: "Hampstead Heath", coords: [51.55521, -0.16571] },
