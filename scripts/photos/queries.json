@@ -1,1 +1,15 @@
-{}
+{
+  "hero": ["Isokon Flats Lawn Road", "Isokon building Hampstead", "Lawn Road Flats"],
+  "levy-house": ["Old Church Street Chelsea Gropius", "66 Old Church Street Chelsea", "Levy House Chelsea Gropius Fry"],
+  "cohen-house": ["64 Old Church Street Chelsea", "Cohen House Mendelsohn Chermayeff", "Old Church Street Mendelsohn"],
+  "isokon-flats": ["Isokon Flats", "Lawn Road Flats Wells Coates", "Isokon building"],
+  "isokon-flats--iso-plaque": ["Gropius Breuer Moholy-Nagy blue plaque", "Isokon blue plaque"],
+  "isokon-flats--iso-stairs": ["Isokon Flats stairs", "Isokon Flats side elevation"],
+  "isokon-gallery": ["Isokon Gallery", "Isokon gallery kitchen", "Isokon garage gallery"],
+  "parkhill-road": ["Parkhill Road Belsize", "Parkhill Road Hampstead"],
+  "parkhill-road--park-mondrian": ["Mondrian plaque Parkhill Road", "Piet Mondrian 60 Parkhill Road"],
+  "parkhill-road--park-moore": ["Henry Moore blue plaque Parkhill Road", "11a Parkhill Road"],
+  "lunch": ["South End Green Hampstead", "South End Road Hampstead"],
+  "willow-road": ["2 Willow Road", "1-3 Willow Road Hampstead", "Goldfinger house Willow Road"],
+  "2-willow-road": ["2 Willow Road interior", "2 Willow Road spiral staircase", "Goldfinger house interior"]
+}
