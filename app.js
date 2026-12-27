@@ -786,10 +786,12 @@ function mountMap(focusId) {
     return L.latLngBounds(pts);
   };
   const fit = (which) => {
-    if (which === "here") map.fitBounds(nearHere(), { padding: [50, 50], maxZoom: 17 });
-    else if (which === "all") map.fitBounds(all, { padding: [30, 30] });
-    else if (which === "opening") map.fitBounds(opening, { padding: [30, 30] });
-    else map.fitBounds(boundsOf([Number(which)]), { padding: [50, 50], maxZoom: 17 });
+    // room for the part buttons above and the note below, so no end pin hides under them
+    const clear = { paddingTopLeft: [30, 130], paddingBottomRight: [30, 90] };
+    if (which === "here") map.fitBounds(nearHere(), { ...clear, maxZoom: 17 });
+    else if (which === "all") map.fitBounds(all, clear);
+    else if (which === "opening") map.fitBounds(opening, clear);
+    else map.fitBounds(boundsOf([Number(which)]), { ...clear, maxZoom: 17 });
   };
 
   if (focusId && markers[focusId]) {
@@ -897,7 +899,7 @@ function route() {
   app.innerHTML = html;
   window.scrollTo(0, 0);
   const h1 = app.querySelector("h1");
-  document.title = h1 ? `${h1.textContent} · ${config.docTitle}` : config.homeTitle;
+  document.title = h1 && h1.textContent !== config.docTitle ? `${h1.textContent} · ${config.docTitle}` : config.homeTitle;
   // Move focus to the new page's heading so screen readers announce the change.
   if (h1 && routed) { h1.tabIndex = -1; h1.focus({ preventScroll: true }); }
   routed = true;
