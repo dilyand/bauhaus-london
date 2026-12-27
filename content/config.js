@@ -3,7 +3,7 @@
 
 export const config = {
   slug: "bauhaus-london",             // storage key and cache names come from this
-  site: "https://bauhaus-london.vercel.app", // no trailing slash. Confirm after the first deploy
+  site: "https://bauhaus-london.vercel.app", // no trailing slash
   port: 4181,                         // one port per tour: saved progress and caches belong to the address
 
   shortName: "Bauhaus",

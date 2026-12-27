@@ -2,6 +2,8 @@
 
 A free, phone-first, self-guided tour of the Bauhaus exiles in 1930s London, from Gropius in Chelsea to the Isokon Flats and 2 Willow Road. Plain HTML, CSS and JavaScript: no build step, no dependencies. Made from [tour-kit](https://github.com/dilyand/tour-kit)'s template.
 
+**Live: https://bauhaus-london.vercel.app**
+
 An independent guide, not affiliated with the places it mentions.
 
 ## Commands
