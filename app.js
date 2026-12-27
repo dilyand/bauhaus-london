@@ -338,7 +338,7 @@ function themeList(withSpotted, focusId) {
   const all = allItems();
   return `<ul class="theme-grid">
     ${themes.map((t) => {
-      const items = all.filter((x) => x.item.themes.includes(t.id));
+      const items = all.filter((x) => x.item.themes?.includes(t.id));
       const got = items.filter((x) => state.checked[x.item.id]);
       const spotted = withSpotted
         ? `<div class="meter" aria-hidden="true"><i style="width:${items.length ? (got.length / items.length) * 100 : 0}%"></i></div>
