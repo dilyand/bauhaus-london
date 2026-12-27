@@ -88,7 +88,7 @@ export const stops = [
     getThere: ["Walk a few steps further down Old Church Street. No. 64 is next door, on the same side as the Levy House."],
     lookFor: { label: "Look for", items: [
       { id: "cohen-strip", text: "The low front wing, with one unbroken strip of window.", themes: ["light"] },
-      { id: "cohen-blind", text: "The block that juts forward beside it, with almost no windows at all." },
+      { id: "cohen-blind", text: "The block that juts forward beside it, with only two thin strips of window." },
       { id: "cohen-long", text: "How long and level the house is. Compare it with the taller block next door." },
     ] },
     context: [
