@@ -6,7 +6,7 @@
 
 // gen:start (written by scripts/gen.mjs: run `npm run gen`)
 const PREFIX = "bauhaus-london";
-const VERSION = "c3b1db0a5be2";
+const VERSION = "d1b884c4c974";
 const APP_FILES = [
   "./",
   "./index.html",
