@@ -1,6 +1,6 @@
 # Bauhaus London: a self-guided architecture tour
 
-Source: https://bauhaus-london.vercel.app/ · Tour text is CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/): quote and share it with a link back to https://bauhaus-london.vercel.app/, non-commercially. The author asks that it is not used to train AI models. Photos are from Wikimedia Commons under free licences and are credited on each page.
+Source: https://www.bauhauslondon.uk/ · Tour text is CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/): quote and share it with a link back to https://www.bauhauslondon.uk/, non-commercially. The author asks that it is not used to train AI models. Photos are from Wikimedia Commons under free licences and are credited on each page.
 
 In the mid-1930s three leading figures of the Bauhaus, Germany's radical school of design, found refuge in a new block of flats in Hampstead. This tour follows them.
 
@@ -48,7 +48,7 @@ Two Modernist houses, side by side, by two pairs of architects.
 
 ### 1. Levy House: 66–68 Old Church Street, by Gropius and Fry
 
-URL: https://bauhaus-london.vercel.app/stop/levy-house/
+URL: https://www.bauhauslondon.uk/stop/levy-house/
 Time: 12 min · Exterior only
 Location: 51.48794, -0.1745
 
@@ -88,7 +88,7 @@ Sources: [Historic England: 66 and 68 Old Church Street](https://historicengland
 
 ### 2. Cohen House: 64 Old Church Street, by Mendelsohn and Chermayeff
 
-URL: https://bauhaus-london.vercel.app/stop/cohen-house/
+URL: https://www.bauhauslondon.uk/stop/cohen-house/
 Time: 8 min · Exterior only
 Location: 51.48755, -0.17425
 
@@ -120,7 +120,7 @@ The flats that took in the Bauhaus exiles, and the artists around the corner.
 
 ### 3. Isokon Flats: A refuge on Lawn Road
 
-URL: https://bauhaus-london.vercel.app/stop/isokon-flats/
+URL: https://www.bauhauslondon.uk/stop/isokon-flats/
 Time: 15 min · Exterior only
 Location: 51.5518, -0.16165
 
@@ -163,7 +163,7 @@ Sources: [Historic England: Isokon Flats](https://historicengland.org.uk/listing
 
 ### 4. Isokon Gallery: Inside the old garage
 
-URL: https://bauhaus-london.vercel.app/stop/isokon-gallery/
+URL: https://www.bauhauslondon.uk/stop/isokon-gallery/
 Time: 40 min · Free interior
 Location: 51.55194, -0.16204
 
@@ -189,7 +189,7 @@ Sources: [Isokon Gallery: the Isokon story](https://isokongallery.org/pages/the-
 
 ### 5. Parkhill Road: A nest of gentle artists
 
-URL: https://bauhaus-london.vercel.app/stop/parkhill-road/
+URL: https://www.bauhauslondon.uk/stop/parkhill-road/
 Time: 15 min · Exterior only
 Location: 51.5509, -0.159
 
@@ -220,7 +220,7 @@ Sources: [Isokon Gallery: Modernism at the Mall](https://isokongallery.org/blogs
 
 ### Lunch at South End Green: Cafés by the Heath
 
-URL: https://bauhaus-london.vercel.app/stop/lunch/
+URL: https://www.bauhauslondon.uk/stop/lunch/
 Time: 45 min
 Location: 51.5544, -0.1651
 
@@ -242,7 +242,7 @@ A terrace that caused a row, and the family house inside it.
 
 ### 6. Willow Road from the street: The terrace that caused a row
 
-URL: https://bauhaus-london.vercel.app/stop/willow-road/
+URL: https://www.bauhauslondon.uk/stop/willow-road/
 Time: 13 min · Exterior only
 Location: 51.55735, -0.169
 
@@ -274,7 +274,7 @@ Sources: [National Trust: the construction of 2 Willow Road](https://www.nationa
 
 ### 7. 2 Willow Road: Inside Goldfinger's home
 
-URL: https://bauhaus-london.vercel.app/stop/2-willow-road/
+URL: https://www.bauhauslondon.uk/stop/2-willow-road/
 Time: 1 hour · Ticketed · booked for 14:00
 Location: 51.5572, -0.16914
 

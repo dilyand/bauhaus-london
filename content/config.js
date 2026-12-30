@@ -3,7 +3,7 @@
 
 export const config = {
   slug: "bauhaus-london",             // storage key and cache names come from this
-  site: "https://bauhaus-london.vercel.app", // no trailing slash
+  site: "https://www.bauhauslondon.uk", // no trailing slash
   port: 4181,                         // one port per tour: saved progress and caches belong to the address
 
   shortName: "Bauhaus",
@@ -21,6 +21,7 @@ export const config = {
   year: 2026,
   author: "Dilyan Damyanov",
   repo: "https://github.com/dilyand/bauhaus-london",
+  reportEmail: "reports@bauhauslondon.uk", // public: where "Report a problem" sends to
   notAffiliated: "the Isokon Gallery, the National Trust or any of the places it mentions",
   analytics: true,
   allowWords: [],                     // words the leftover check would otherwise reject

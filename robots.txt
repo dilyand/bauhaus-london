@@ -24,4 +24,4 @@ User-agent: Omgilibot
 User-agent: Timpibot
 Disallow: /
 
-Sitemap: https://bauhaus-london.vercel.app/sitemap.xml
+Sitemap: https://www.bauhauslondon.uk/sitemap.xml
